@@ -1,0 +1,9 @@
+[submodule "Protipo-tesis"]
+	path = Protipo-tesis
+	url = https://github.com/Jahir13/Protipo-tesis.git
+[submodule "Modulo_Auditoria"]
+	path = Modulo_Auditoria
+	url = https://github.com/estebanda2k1/Modulo_Auditoria
+[submodule "OTP-BREAKER"]
+	path = OTP-BREAKER
+	url = https://github.com/alekseinavalforever1-eng/OTP-BREAKER.git
